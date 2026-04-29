@@ -9,7 +9,11 @@ const client = new MongoClient(process.env.MONGO_URL);
 
 let db;
 
+
+
 async function initDB() {
+
+  
   if (!db) {
     await client.connect(); 
     db = client.db("dragon-news");
