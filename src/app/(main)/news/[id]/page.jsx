@@ -41,6 +41,8 @@ const NewsDetailsPage = async ({ params }) => {
     );
   }
 
+  
+
  return (
     <div className="card bg-base-100 border border-gray-200 rounded-md p-5 shadow-sm max-w-4xl mx-auto">
       
